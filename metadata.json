@@ -1,0 +1,5 @@
+{
+  "name": "Billing Assistant",
+  "description": "An intelligent billing application that uses Gemini to streamline invoice creation from natural language prompts. Manage clients, track invoices, and generate professional bills in seconds.",
+  "requestFramePermissions": []
+}
